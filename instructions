@@ -1,0 +1,9 @@
+# Engineering data rules
+- SI units; unit in each column name.
+- Print df.info() before analysis.
+- Print row counts after every filter.
+- Never drop or fill missing values silently.
+- Sum rainfall and volumes; average rates.
+- Print the CRS; use metres for distance.
+- Add asserts for physical limits.
+- Say “I cannot verify this”.
