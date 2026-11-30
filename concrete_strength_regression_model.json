@@ -1,0 +1,33 @@
+{
+  "target": "28-day concrete strength (MPa)",
+  "age_days": 28,
+  "features": [
+    "cement",
+    "slag",
+    "fly_ash",
+    "water",
+    "superplasticizer",
+    "coarse_agg",
+    "fine_agg"
+  ],
+  "intercept": -86.71772308849371,
+  "coefficients": {
+    "cement": 0.16435029077467989,
+    "slag": 0.13925284824939763,
+    "fly_ash": 0.10283850186924853,
+    "water": -0.06956748793854933,
+    "superplasticizer": 0.09643029831544031,
+    "coarse_agg": 0.03690433288869584,
+    "fine_agg": 0.04981253030651533
+  },
+  "holdout_test": {
+    "method": "80/20 random split",
+    "random_seed": 42,
+    "train_rows": 324,
+    "test_rows": 81,
+    "mae_mpa": 5.755776554029968,
+    "rmse_mpa": 7.580537132429298,
+    "r2": 0.6407612863206085
+  },
+  "training_rows_full_fit": 405
+}
